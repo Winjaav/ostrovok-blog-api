@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Базы данных
+postgres_data/
+redis_data/
+
+# IDE
+.vscode/
+.idea/
+
+# Tests
+.pytest_cache/
